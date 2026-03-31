@@ -1,0 +1,54 @@
+body {
+  min-width: 320px;
+  max-width: 750px;
+  margin: 0 auto;
+  height: 1200px;
+  background-color: #f2f4f7;
+}
+@media screen and (min-width: 750px) {
+  html {
+    font-size: 37.5px !important;
+    /*750px/20分*/
+  }
+}
+a {
+  text-decoration: none;
+  color: #707070;
+}
+.wrap {
+  background-color: #fff;
+}
+.header {
+  height: 2.1333rem;
+  border-bottom: 1px solid #eaeaea;
+  text-align: center;
+  line-height: 2.1333rem;
+  font-size: 0.9333rem;
+  color: #1c1c1c;
+}
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 1.2rem 0 1.6rem 0;
+}
+.nav .items {
+  display: flex;
+  width: 33.33%;
+  flex-direction: column;
+  align-items: center;
+}
+.nav .items:nth-child(-n+3) {
+  margin-bottom: 1.6533rem;
+}
+.nav .items img {
+  width: 3.7067rem;
+  height: 3.7067rem;
+}
+.nav .items span {
+  font-size: 0.6667rem;
+  color: #707070;
+}
+.go {
+  margin: 0 0.2667rem;
+  padding-bottom: 1.1467rem;
+}
